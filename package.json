@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "node init && node server.js",
-    "dev": "node init && node --watch server.js",
+    "start": "node server.js",
+    "dev": "node --watch server.js",
     "check": "node --check server.js && node --check src/app.js && node --check src/modules/auth/auth.controller.js && node --check src/modules/interview/interview.controller.js"
   },
   "keywords": [],
